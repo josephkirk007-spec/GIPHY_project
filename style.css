@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: azure;
+    color: white;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 3rem;
+    color: black;
+}
+
+.search-box{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 10px;
+}
+
+.search-box input{
+    padding: 12px;
+    width: 300px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.search-box button{
+    padding: 12px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-box button:hover{
+    background-color: #0056b3;
+}
+
+.gif-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.gif-card{
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.gif-card:hover{
+    transform: scale(1.05);
+}
+
+.gif-card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.gif-info{
+    padding: 10px;
+}
+
+.gif-info p{
+    font-size: 1.2rem;
+}
